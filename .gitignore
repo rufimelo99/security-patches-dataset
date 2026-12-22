@@ -26,3 +26,8 @@ data/nvd/raw/nvd_cves_delta.json
 scripts/config/github.json
 __pycache__/
 *.pyc
+*.csv
+*.jsonl
+*.md
+*.json
+.venv/

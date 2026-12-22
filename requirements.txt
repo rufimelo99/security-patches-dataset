@@ -9,3 +9,4 @@ seaborn
 gdown
 colored
 cvss
+pyyaml

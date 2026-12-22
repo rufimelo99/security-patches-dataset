@@ -1,0 +1,30 @@
+[project]
+name = "security-patches-dataset"
+version = "2.0.0"
+description = "Security patches dataset: NVD/OSV vulnerabilities linked to the GitHub commits that fix them"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4",
+    "colored",
+    "cvss",
+    "gdown",
+    "gitpython",
+    "numpy",
+    "pandas",
+    "pygithub",
+    "pyyaml",
+    "requests",
+    "seaborn",
+    "tqdm",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+# Scripts are run directly (python scripts/pipeline.py); nothing to build or install.
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

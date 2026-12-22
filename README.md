@@ -23,15 +23,17 @@ Datasets that only consider vulnerabilities with patches available through GitHu
 
 ### Installation
 
-Configure environment:
+With [uv](https://docs.astral.sh/uv/) (recommended):
 
 ```bash
-./install
+uv sync
+uv run python scripts/pipeline.py run
 ```
 
-Activate environment:
+Or with conda:
 
 ```bash
+./install.sh
 conda activate sec-patches
 ```
 
